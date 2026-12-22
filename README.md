@@ -1,2 +1,5 @@
-# Sphere-Rationality
-Research note on full tangential jets and rationality of CR maps between spheres.
+# Full Tangential Jets and Rationality of CR Maps between Spheres
+
+[PDF](./Sphere-Rationality.pdf)
+
+AI-assisted; details are being checked.
